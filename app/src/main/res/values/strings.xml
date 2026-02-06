@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FaceBookTimeLineKotlin</string>
+    <string name="hr_text">2 hrs</string>
+    <string name="more_icon">MoreIcon</string>
+    <string name="post_txt">Buckle up, because change is coming to WordPress</string>
+    <string name="url_txt">http://unblast.com/color-schemes</string>
+    <string name="post_image">post_image</string>
+    <string name="profile_image">profile_image</string>
+    <string name="unblast">Unblast</string>
+    <string name="like">Like</string>
+    <string name="comment">Comment</string>
+    <string name="share">Share</string>
+</resources>
